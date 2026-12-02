@@ -1,0 +1,8 @@
+# Python 3.10+；声明兼容下限，由 pip 按 Python 版本选择可用版本。
+fastapi>=0.115.6,<1
+starlette>=0.41.3,<2
+uvicorn>=0.30.6,<1
+httpx>=0.28.1,<1
+Jinja2>=3.1.6,<4
+PyYAML>=6.0.2,<7
+pydantic>=2.10.0,<3

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block scripts %}<script src="/static/app.js" defer></script>{% endblock %}
+{% block content %}
+<a class="back-link" href="/">← 全部工具</a>
+<section class="tool-intro">
+  <p class="eyebrow">{{ tool.category }}</p>
+  <h1>{{ tool.name }}</h1>
+  <p>{{ tool.description }}</p>
+  {% if tool.disclaimer %}<p class="disclaimer">{{ tool.disclaimer }}</p>{% endif %}
+</section>
+<div class="workspace" id="tool-app" data-tool-id="{{ tool.id }}">
+  <section class="panel" aria-labelledby="form-heading">
+    <div class="panel-heading"><h2 id="form-heading">说说你的需求</h2><button type="button" id="example-button" class="text-button" hidden>试试示例</button></div>
+    <form id="tool-form" aria-busy="true">
+      <div id="form-fields"><p role="status">正在加载工具…</p></div>
+      <button id="submit-button" class="button submit-button" type="submit" disabled>生成内容 <span aria-hidden="true">↗</span></button>
+    </form>
+    <p id="form-error" class="error" role="alert"></p>
+    <noscript>请启用 JavaScript 后使用生成工具。</noscript>
+  </section>
+  <section class="panel result-panel" aria-labelledby="result-heading">
+    <div class="panel-heading"><h2 id="result-heading">给你的初稿</h2><button type="button" id="copy-button" class="text-button" disabled>复制内容</button></div>
+    <p id="result-status" role="status" aria-live="polite">填好左侧信息，灵感马上就来。</p>
+    <div id="result" class="result-content"></div>
+  </section>
+</div>
+{% endblock %}

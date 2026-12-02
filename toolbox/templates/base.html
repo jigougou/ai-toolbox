@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="keywords" content="{{ keywords }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:site_name" content="{{ site_name }}">
+  <meta name="theme-color" content="#16213A">
+  <link rel="stylesheet" href="/static/style.css">
+  {% block scripts %}{% endblock %}
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="返回首页"><span class="brand-mark">AI</span>{{ site_name }}</a>
+    <span class="header-note">把时间留给更重要的事</span>
+  </header>
+  <main id="main">{% block content %}{% endblock %}</main>
+  <footer>AI 辅助创作 · 发布前请核实内容 · 请勿提交个人隐私或商业机密</footer>
+</body>
+</html>

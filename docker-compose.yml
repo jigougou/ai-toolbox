@@ -1,0 +1,13 @@
+services:
+  toolbox:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file: .env
+    volumes:
+      - toolbox-data:/app/data
+      - ./tools:/app/tools:ro
+    restart: unless-stopped
+
+volumes:
+  toolbox-data:

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">你的日常效率搭子</p>
+  <h1>少一点重复，<br>多一点<span>好想法。</span></h1>
+  <p class="hero-description">从一篇种草笔记到一封得体的邮件，选一个工具，<br class="desktop-break">让散乱的想法变成清晰的初稿。</p>
+  <a class="button" href="#tools">找一个顺手的工具 <span aria-hidden="true">↗</span></a>
+</section>
+<div id="tools">
+{% for category, items in groups.items() %}
+<section class="tool-group" aria-labelledby="category-{{ loop.index }}">
+  <div class="section-heading"><h2 id="category-{{ loop.index }}">{{ category }}</h2><span>{{ items|length }} 个工具</span></div>
+  <div class="tool-grid">
+  {% for item in items %}
+    <a class="tool-card" href="/t/{{ item.id }}">
+      <span class="card-icon" aria-hidden="true">✦</span>
+      <h3>{{ item.name }}</h3>
+      <p>{{ item.description }}</p>
+      <span class="card-action">开始使用 <span aria-hidden="true">→</span></span>
+    </a>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+</div>
+{% endblock %}
