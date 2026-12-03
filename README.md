@@ -15,9 +15,9 @@
 
 ![工具首页](docs/screenshot-home.png)
 
-<!-- 截图待补：docs/screenshot-tool.png，截填入 YAML 自带示例后的表单、fake 演示结果和复制按钮。
-![工具表单与结果](docs/screenshot-tool.png)
--->
+下图是接入真实模型后的“小红书种草笔记”工具：点“试试示例”填表，提交后得到标题、正文、话题标签和待补充信息。
+
+![工具表单与真实模型生成结果](docs/screenshot-tool.png)
 
 ## 快速开始（3 条命令）
 
