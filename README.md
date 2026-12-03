@@ -13,9 +13,8 @@
 > 首页按类别展示 10 个工具，进入工具页可填表、提交并复制结果。
 > 默认 fake 模式返回固定演示回复；真实生成需在下文配置模型。
 
-<!-- 截图待补：docs/screenshot-home.png，截首页分类与工具卡片，使用虚构品牌。
 ![工具首页](docs/screenshot-home.png)
--->
+
 <!-- 截图待补：docs/screenshot-tool.png，截填入 YAML 自带示例后的表单、fake 演示结果和复制按钮。
 ![工具表单与结果](docs/screenshot-tool.png)
 -->
